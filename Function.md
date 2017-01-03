@@ -24,7 +24,8 @@ func(x : 1, y : 2) { x + y }
 func(y : 2) // returns 3
 ```
 
-When do I need to specify the return type, basically whenever you create a loop like this
+### When do I need to specify the return type
+Basically whenever you create a loop like this
 ```
 func() { func() }
 ```

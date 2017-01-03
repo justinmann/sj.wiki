@@ -10,3 +10,11 @@ Add to a list
 l: [1, 2, 3]
 l.add(4)
 ```
+
+Iterate over list
+```
+l: [1, 2, 3]
+total= 0
+l.each(^(i'int) {
+total+= i
+})

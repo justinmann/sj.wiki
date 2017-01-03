@@ -32,15 +32,20 @@ class(
 c : class(x : 0)
 ```
 
-Static class
+Static class/namespace
 ```
 class : ^(
 	x = 0
 	method1() { x += 1 }
+	class2(
+		y = 2
+		method2() { y += 1 }
+	) { this }
 ) { this }
 
 class.x = 2
 class.method1()
+c : class.class2(y = 1)
 ```
 
 

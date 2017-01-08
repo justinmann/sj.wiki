@@ -7,7 +7,7 @@ if x == 0 {
 }
 ```
 
-If blocks return a value, so you can do
+The block for the `if` or `else` returns a value, so if you want to choose between two possible values: hi and bye, based on x you could write it like this:
 ```
 result : if x == 0 { "hi" } else { "bye" }
 ```

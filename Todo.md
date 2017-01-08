@@ -1,7 +1,3 @@
-* required parameter
-```
-func(i:'int)
-```
 * exception
 ```
 throw 12

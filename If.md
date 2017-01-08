@@ -17,7 +17,7 @@ Or if you want to make a more complex decision with an `else if`:
 result : if x == 0 { "hi" } else if x == 1 { "hello" } else { "bye" }
 ```
 
-If the `else` block is not used then it will use the default value for the type in the `if` condition
+If the `else` block is not used, then it will use the default value for the type in the `if` block
 ```
 x : 1
 result : if x == 0 { true } // result will be false which is the default value for type bool

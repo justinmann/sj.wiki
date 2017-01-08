@@ -1,4 +1,4 @@
-[Todo List](https://github.com/justinmann/sj/blob/master/doc/_todo.md)
+[Todo List](https://github.com/justinmann/sj/wiki/Todo)
 
 The SJ language based on the following principles:
 * minimize heap allocation

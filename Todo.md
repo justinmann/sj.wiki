@@ -105,6 +105,10 @@ l[0].x
 # Future
 * llvm optimization
 * derived class
+```
+b() { this }
+a#b() { this }
+```
 * private var
 * interface
 * security for "scripting" version

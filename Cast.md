@@ -1,8 +1,14 @@
-To cast from one type another do
+If you need to convert (cast) from one type to another you can use the "cast" operator. It can handle converting between the basic types: int, float, and bool. 
 ```
+// int to float
 1 as float
-```
-Or
-```
+
+// float to int
 1.0 as int
+```
+
+It can also handle converting between functions.
+```
+c: classC()
+b: c as classB
 ```

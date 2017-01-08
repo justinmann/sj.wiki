@@ -1,9 +1,9 @@
-Single line comments
+Single line comments:
 ```
 // This is a comment
 ```
 
-Multi line comments
+Multi line comments:
 ```
 /*
 This is a comment

@@ -1,4 +1,4 @@
-The syntax is very C-like, but the `()` around the condition is not used and the block must be surrounded by `{}`
+The syntax is very C-like, but the `()` around the condition is not used and the [block](https://github.com/justinmann/sj/wiki/Block) must be surrounded by `{}`
 ```
 if x == 0 {
 	"hi"

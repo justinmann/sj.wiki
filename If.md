@@ -7,12 +7,12 @@ if x == 0 {
 }
 ```
 
-The block for the `if` or `else` returns a value, so if you want to choose between two possible values: hi and bye, based on x you could write it like this:
+The `if` statement will return a value, so if you want to choose between two possible values: hi and bye, based on x you could write it like this:
 ```
 result : if x == 0 { "hi" } else { "bye" }
 ```
 
-Else if is included
+Or if you want to make a more complex decision with an `else if`:
 ```
 result : if x == 0 { "hi" } else if x == 1 { "hello" } else { "bye" }
 ```

@@ -7,7 +7,7 @@ if x == 0 {
 }
 ```
 
-The `if` statement will return a value, so if you want to choose between two possible values: hi and bye, based on x you could write it like this:
+The `if` statement can return a value, so if you want to choose between two possible values: hi and bye, based on x you could write it like this:
 ```
 result : if x == 0 { "hi" } else { "bye" }
 ```

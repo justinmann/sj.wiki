@@ -1,6 +1,10 @@
-* exception
+* catch exception
 ```
-throw 12
+func() {
+	throw 12
+} catch {
+	13
+}
 ```
 * for loop
 ```
@@ -95,7 +99,28 @@ l[0].x
 * stream
 
 # Future
+* option type for null values
+```
+t : option<int>(1)
+t : option<int>()
+t.isEmpty
+t.get() // throws ValueIsEmpty exception
+```
 * llvm optimization
+* catch variable
+```
+f() {
+	
+} catch {
+	_ as int
+}
+```
+* uncatchable exception
+```
+f() {
+	die "foo"
+} catch { }
+```
 * derived class
 ```
 b() { this }

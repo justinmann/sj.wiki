@@ -1,7 +1,3 @@
-* anonymous function name
-```
-a: ^() { 1 }
-```
 * required parameter
 ```
 func(i:'int)

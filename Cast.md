@@ -1,6 +1,6 @@
 If you need to convert (cast) from one type to another you can use the "cast" operator. It can handle converting between the basic types: int, float, and bool. 
 
-To cast from one type to another do:
+To cast from one type to another:
 ```
 // int to float
 1 as float

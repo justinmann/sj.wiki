@@ -1,7 +1,39 @@
-* anonymous function name: ^
-* required parameter: func(i:'int)
+* anonymous function name
+```
+a: ^() { 1 }
+```
+* required parameter
+```
+func(i:'int)
+```
 * exception
+```
+throw 12
+```
 * for loop
+```
+// only valid for int type
+for (i : 1 to 10) {
+}
+
+for (i : x to y) {
+}
+```
+* while loop
+```
+x = 0
+while (x < 1) {
+	x = x + 1
+}
+```
+* special math ops
+```
+x = 0
+x ++
+x += 1
+x --
+x -= 2
+```
 * template
 ```
 class<t>(

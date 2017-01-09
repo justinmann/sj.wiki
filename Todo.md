@@ -40,10 +40,6 @@ class<t>(
 c: class<int>()
 c.set(c.get() + 1)
 ```
-* extern function
-```
-cos(4.0)
-```
 * extern array class
 ```
 b: array<int>()

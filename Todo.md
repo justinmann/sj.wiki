@@ -1,11 +1,3 @@
-* catch exception
-```
-func() {
-	throw 12
-} catch {
-	13
-}
-```
 * for loop
 ```
 // only valid for int type

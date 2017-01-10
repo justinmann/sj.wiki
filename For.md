@@ -22,3 +22,9 @@ The start and end value must be integers:
 // This is invalid
 for x : 1.0 to 2.0 {}
 ```
+
+For loops do not return value:
+```
+// This is invalid
+result : for x : 1 to 10 {}
+```

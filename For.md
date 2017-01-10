@@ -17,6 +17,13 @@ func() {
 for x : func() to func() {}
 ```
 
+If start is greater than end then the for loop will not run:
+```
+for x : 10 to 1 {
+	// This will never run
+}
+```
+
 The start and end value must be integers:
 ```
 // This is invalid

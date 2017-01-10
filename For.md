@@ -8,7 +8,7 @@ for x : 1 to 10 {
 }
 ```
 
-The start and end value can be expression, which will be evaluated before the for loop runs:
+The start and end value can be expressions, which will be evaluated before the for loop runs:
 ```
 func() {
 	1

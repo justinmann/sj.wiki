@@ -1,0 +1,24 @@
+For loops have very limited functionality which lets run very quickly.
+
+You can use them to go from a start value to an end value by increment by one:
+```
+total = 0
+for x : 1 to 10 {
+	total += x
+}
+```
+
+The start and end value can be expression, which will be evaluated before the for loop runs:
+```
+func() {
+	1
+}
+
+for x : func() to func() {}
+```
+
+The start and end value must be integers:
+```
+// This is invalid
+for x : 1.0 to 2.0 {}
+```

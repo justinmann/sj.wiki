@@ -1,12 +1,3 @@
-* for loop
-```
-// only valid for int type
-for (i : 1 to 10) {
-}
-
-for (i : x to y) {
-}
-```
 * while loop
 ```
 x = 0

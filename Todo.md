@@ -1,11 +1,3 @@
-* special math ops
-```
-x = 0
-x ++
-x += 1
-x --
-x -= 2
-```
 * template
 ```
 class<t>(

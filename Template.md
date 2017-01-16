@@ -23,6 +23,6 @@ func() { }
 
 class!item() { }
 
-a : map!string, func() // template type list is separated with comma
-b ; map!string, class!int() // template type inside template type
+a : map![string, func]() // template type list is separated with comma
+b ; map![string, class!int]() // template type inside template type
 ```

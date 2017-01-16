@@ -1,13 +1,3 @@
-* template
-```
-class<t>(
-	x:'t
-	get() { x }
-	set(a:'t) { x = a }
-) { this }
-c: class<int>()
-c.set(c.get() + 1)
-```
 * extern array class
 ```
 b: array<int>()
@@ -59,10 +49,7 @@ l[0].x
 * string
 * heap alloc
 * ref counting
-* map
-* stream
 
-# Future
 * option type for null values
 ```
 t : option<int>(1)
@@ -70,6 +57,17 @@ t : option<int>()
 t.isEmpty
 t.get() // throws ValueIsEmpty exception
 ```
+
+* derived class
+```
+b() { this }
+a#b() { this }
+```
+* interface
+
+# Future
+* map
+* stream
 * llvm optimization
 * catch variable
 ```
@@ -85,12 +83,5 @@ f() {
 	die "foo"
 } catch { }
 ```
-* derived class
-```
-b() { this }
-a#b() { this }
-```
 * private var
-* interface
 * security for "scripting" version
-* attributes on method/class that marks it as using io, at compile all derived classes and users of method are also tagged with this attribute.

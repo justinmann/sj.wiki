@@ -1,50 +1,10 @@
-* array syntax
-```
-a : [1, 2, 3]
-a[0] = 2		// find method 'set'
-a[0]			// find method 'get'
-```
+* local vs parent
 
-```
-class(x : 'int) { this }
-a : [class(1), class(2), class(3)]
-c : a[0]
-c.x
-```
+* no include outside of global
 
-* dot notation on return value
-```
-class(x : 0) { this }
-func() { class(1) }
-func().x
-```
+* try nested include
 
-* list
-```
-list!t(
-	items = array!t(5)
-	
-	add(element : 't) {
-		if (items.size < count) {
-			items = items.grow(count * 2)
-		}
-		items.set(count, element)
-		count = count + 1 
-	}
-
-	get(index : 'int) {
-		items.get(index)
-	}
-
-	set(index : 'int, element : 't) {
-		items.set(index, element)
-	}
-) { this }
-
-a : list!int([1])
-a.add(1)
-a[0]
-```
+* use [] for list instead of array
 
 * string
 ```
@@ -55,6 +15,7 @@ a[1] = 'c'
 
 * heap alloc
 * ref counting
+* array grow
 
 * lambda
 ```
@@ -88,9 +49,8 @@ b() { this }
 a#b() { this }
 ```
 
-* interface
-
 # Future
+* interface
 * map
 * stream
 * llvm optimization

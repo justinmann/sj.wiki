@@ -18,6 +18,7 @@ total = 0
 l.each(^(i'int) {
 	total += i
 })
+```
 
 List is built on top a low-level array, that can be used but should generally be ignored.
 ```

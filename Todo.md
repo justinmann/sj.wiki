@@ -1,21 +1,7 @@
-* local vs parent
-
-* no include outside of global
-
-* try nested include
-
-* use [] for list instead of array
-
-* string
-```
-a : "hello"
-a[0]
-a[1] = 'c'
-```
-
 * heap alloc
 * ref counting
 * array grow
+* fix throw
 
 * lambda
 ```
@@ -43,17 +29,15 @@ t.isEmpty()			// returns true
 t.get() 			// throws ValueIsEmpty exception
 ```
 
-* derived class
-```
-b() { this }
-a#b() { this }
-```
+* interface
+
 
 # Future
 * interface
 * map
 * stream
 * llvm optimization
+* derived class ??
 * catch variable
 ```
 f() {

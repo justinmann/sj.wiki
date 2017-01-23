@@ -18,3 +18,11 @@ total = 0
 l.each(^(i'int) {
 	total += i
 })
+
+List is built on top a low-level array, that can be used but should generally be ignored.
+```
+a : array(1)
+a.set(0, a.get(1))
+// or
+a[0] = a[0]
+```

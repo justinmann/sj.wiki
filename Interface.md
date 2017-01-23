@@ -23,7 +23,9 @@ newbutton implements ibutton (
 		if (i == ibutton) {
 			b as ibutton
 		} else {
-			this as i
+			// this == "as" function, parent == "newbutton" function
+			// invoking an interface like a function cannot be overridden using the "as" function
+			i(parent)	
 		}
 	}
 ) { this }

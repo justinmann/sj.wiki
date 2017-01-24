@@ -1,5 +1,15 @@
 * heap alloc
+	* if returned from function, but not this
+	* if stored in parent
+
 * ref counting
+	* retain if stored
+	* retain if returned
+	* release old value for mutable store
+	* release local vars at end of function
+	* release returned values at end of function
+	* release function var on destructor
+
 * array grow
 * fix throw
 

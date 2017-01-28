@@ -1,7 +1,3 @@
-* heap alloc
-	* if returned from function, but not this
-	* if stored in parent
-
 * ref counting
 	* retain if stored
 	* retain if returned

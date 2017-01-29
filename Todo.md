@@ -1,13 +1,13 @@
-* ref counting
-	* retain if stored
-	* retain if returned
-	* release old value for mutable store
-	* release local vars at end of function
-	* release returned values at end of function
-	* release function var on destructor
+* debug output
+* debug check stack ref count
+* enter/leave func debug call
+* debug too many releases
+* debug too many retains
 
+* string destructor
 * array grow
 * fix throw
+* optimize this return
 
 * lambda
 ```
@@ -39,9 +39,9 @@ t.get() 			// throws ValueIsEmpty exception
 
 
 # Future
-* interface
 * map
 * stream
+* weak pointer
 * llvm optimization
 * derived class ??
 * catch variable

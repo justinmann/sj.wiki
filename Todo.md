@@ -1,13 +1,8 @@
-* debug output
-* debug check stack ref count
-* enter/leave func debug call
-* debug too many releases
-* debug too many retains
-
-* string destructor
+* custom destructor
+* list destructor
+* array delete handle nullptr
 * array grow
 * fix throw
-* optimize this return
 
 * lambda
 ```

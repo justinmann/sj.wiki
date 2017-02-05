@@ -1,5 +1,3 @@
-* custom destructor
-* list destructor
 * array delete handle nullptr
 * array grow
 * fix throw

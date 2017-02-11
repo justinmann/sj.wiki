@@ -1,6 +1,6 @@
-* array delete handle nullptr
-* array grow
-* fix throw
+
+* do not allow local value to override parent this var
+* only get parent at top of function
 
 * lambda
 ```
@@ -29,7 +29,7 @@ t.get() 			// throws ValueIsEmpty exception
 ```
 
 * interface
-
+* fix throw
 
 # Future
 * map

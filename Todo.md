@@ -1,17 +1,48 @@
-* remove extra "this" types
-* only get parent at top of function
-
 * lambda
 ```
-item(x = 0) { this }
+func() {
+	counter : 5
+	l.each(^{ 
+		item.x = item.x + counter
+	})
+}
+...
+each(cb : '(item : 'class)void) {
+	cb(item : class(1))
+}
+```
+```
+func() {
+	counter : 5
+	l.each(cb: <this, anon_1>)
+}
+...
+each(cb : '<any,(:lamba_1)>) {
+	cb._2(lambda_1(parent: cb._1, item: item))
+}
+...
+lambda_1(parent : 'any, item : 'class)
+...
+anon_1(this : 'lambda_1) {
+	parent : this.parent as func
+	this.item.x = this.item.x + parent.x
+}
+```
 
-l: list!item()
-l.add(item(1))
-l.add(item(2))
-l.each(^(i:'item) { 
-	i.x = i.x + 1
-})
-l[0].x
+
+```
+func() {
+	counter : 5
+	result : ^(item : 'class) { 
+		item.x = item.x + counter
+	}
+	l.each(result)
+}
+```
+```
+func() {
+	
+}
 ```
 
 * option type for null values
@@ -31,6 +62,7 @@ t.get() 			// throws ValueIsEmpty exception
 * fix throw
 
 # Future
+* inline functions
 * map
 * stream
 * weak pointer

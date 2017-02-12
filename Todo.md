@@ -1,5 +1,4 @@
-
-* do not allow local value to override parent this var
+* remove extra "this" types
 * only get parent at top of function
 
 * lambda
@@ -35,8 +34,6 @@ t.get() 			// throws ValueIsEmpty exception
 * map
 * stream
 * weak pointer
-* llvm optimization
-* derived class ??
 * catch variable
 ```
 f() {
@@ -52,4 +49,3 @@ f() {
 } catch { }
 ```
 * private var
-* security for "scripting" version

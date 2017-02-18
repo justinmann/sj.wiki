@@ -1,9 +1,13 @@
 ```
-interface ibutton (
-	click: ()void
+@control (
+	layout: (:int, :int) void
 )
 
-button implements ibutton (
+@button < @control (
+	click: () void
+)
+
+button @button (
 	click() {
 		print("clicked")
 		void
@@ -11,21 +15,21 @@ button implements ibutton (
 ) { this }
 
 b : button()
-ib : b as ibutton
+ib : b as @button
 ib.click()
 ```
 
 A class does not need to actually implement an interface directly, it can create another class and use it to handle the interface implementation. Doing this requires overriding the default interace querying functionality:
 ```
-newbutton implements ibutton (
+newbutton @button (
 	b : button()
 	
-	ibutton() {
-		b as ibutton
+	@button() {
+		b as @button
 	}
 ) { this }
 
 b : newbutton()
-ib : b as ibutton
+ib : b as @button
 ib.click()
 ```

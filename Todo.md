@@ -1,11 +1,9 @@
 * interface
-	* function type
-	* interface definition list of function type
-	* implements
+	* verify function implements interfaces
+	* find interface type from name
 	* cfuncdef with cintdef list
 	* create cint from cintdef
 	* ctype from interface
-	* find interface type from name
 	* create call to interface method
 	* "cast" from function to interface
 	* interface derivation

@@ -20,14 +20,8 @@ A class does not need to actually implement an interface directly, it can create
 newbutton implements ibutton (
 	b : button()
 	
-	as(i : 'interface) {
-		if (i == ibutton) {
-			b as ibutton
-		} else {
-			// this == "as" function, parent == "newbutton" function
-			// invoking an interface like a function cannot be overridden using the "as" function
-			i(parent)	
-		}
+	ibutton() {
+		b as ibutton
 	}
 ) { this }
 

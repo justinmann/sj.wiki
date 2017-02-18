@@ -3,7 +3,7 @@
 	layout: (:int, :int) void
 )
 
-@button[@control] (
+@button @control (
 	click: () void
 )
 
@@ -25,7 +25,7 @@ ib.click()
 
 A class does not need to actually implement an interface directly, it can create another class and use it to handle the interface implementation. Doing this requires overriding the default interace querying functionality:
 ```
-newbutton@[button, list!@control] (
+newbutton @button, @list!@control (
 	b : button()
 	children: list!@control
 

@@ -1,11 +1,12 @@
 ```
 interface ibutton (
-	click()'void
+	click: ()void
 )
 
 button implements ibutton (
-	click()'void {
+	click() {
 		print("clicked")
+		void
 	}
 ) { this }
 

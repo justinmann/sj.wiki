@@ -1,48 +1,16 @@
 * interface
-	* verify function implements interfaces
-	* find interface type from name
-	* cfuncdef with cintdef list
-	* create cint from cintdef
-	* ctype from interface
-	* create call to interface method
-	* "cast" from function to interface
-	* interface derivation
-	* interface property - wrap field with function
-
-```
-interface ibutton(
-	click: '(:int, :int) void 		// Can have default values
-)
-
-interface ibuttonfactory(
-	create: '() ibutton
-)
-
-interface ilist(
-)
-
-buttonfactory: ^ implements ibuttonfactory(
-	create() {
-		button() as ibutton
-	}
-)
-
-button implements ibutton, ilist (
-	ibutton() { this as ibutton }	// Optional, will assume that interface is implemented by this class
-	ilist() { children as ilist }	// Reqiured, this redirects the interface to point to an inner var 'children'
-
-	click(x : 'int, y : 'int) { } // Cannot have default values
-	children : list!node()
-)
-
-b : buttonfactory.create()
-b.click(1, 1)
-
-```
-
+	* template return type
+	* template arg
+	* template interface
+	* ref counting
+	* return type release
+	* return type heap
+	* arg type release
+	* arg type heap
+	* verify function implements interface method type
 
 * lambda
-
+```
 result'(item:class)void = {
 	ghgk
 }
@@ -51,8 +19,7 @@ result = ^(
 	parent: this
 	invoke(item: 'class) { }
 ) { this }
-
-
+```
 ```
 func() {
 	counter : 5
@@ -82,8 +49,6 @@ anon_1(this : 'lambda_1) {
 	this.item.x = this.item.x + parent.x
 }
 ```
-
-
 ```
 func() {
 	counter : 5
@@ -114,6 +79,9 @@ t.get() 			// throws ValueIsEmpty exception
 
 
 # Future
+* cast from interface to another interface
+* interface derivation
+* interface property - wrap field with function
 * inline functions
 * map
 * stream

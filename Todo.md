@@ -1,12 +1,7 @@
 * interface
-	* template return type
-	* template arg
-	* template interface
-	* ref counting
 	* return type release
 	* return type heap
-	* arg type release
-	* arg type heap
+	* ref counting
 	* verify function implements interface method type
 
 * lambda

@@ -1,15 +1,17 @@
 ```
 #adapter(
-	shrink()
+	shrink()'void
 )
 
 #shape(
-	getAdapter()#adapter
+	getAdapter()'#adapter
 )
 
 buttonAdapter#adapter(
 	
-	shrink()
+	shrink() {
+		void
+	}
 )
 
 button#shape(

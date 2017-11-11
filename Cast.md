@@ -2,15 +2,9 @@ If you need to convert (cast) from one type to another you can use the "cast" op
 
 To cast from one type to another:
 ```
-// int to float
-1 as float
+// i32 to f32
+1 as f32
 
-// float to int
-1.0 as int
-```
-
-It can also handle converting between functions:
-```
-c: classC()
-b: c as classB
+// f64 to i32
+1.0 as i32
 ```

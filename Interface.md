@@ -1,13 +1,13 @@
 ```
-#control (
-	layout: (:int, :int) void
+#icontrol (
+	layout(x: i32, y: i32)'void
 )
 
-#button #control (
-	click: () void
+#ibutton (
+	click()'void
 )
 
-button #button (
+button #[ibutton, icontrol] (
 	click() {
 		print("clicked")
 		void
@@ -15,26 +15,30 @@ button #button (
 ) { this }
 
 b : button()
-ib : b#button
+ib : b as ibutton
 ib.click()
 ```
 
 A class does not need to actually implement an interface directly, it can create another class and use it to handle the interface implementation. Doing this requires overriding the default interace querying functionality:
 ```
-#list!item (
-	get: (:int)item
+#iarray!item (
+	get(index : i32)'item
 )
 
-newbutton #button, #list!#control (
+newbutton #[ibutton, iarray!control] (
 	b : button()
-	children: list!#control
+	children : array!control()
 
-	#list!#control() {
-		children#list!#control
+	asIbutton() {
+		button as ibutton
+	}
+
+	asIarray!control() {
+		children as iarray!control
 	}	
 ) { this }
 
 b : newbutton()
-ib : b#button
+ib : b as ibutton
 ib.click()
 ```

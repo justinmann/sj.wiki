@@ -36,6 +36,6 @@ bar() { foo() }
 ```
 You will need to manually specify the type
 ```
-foo()'int { bar() }
-bar()'int { foo() }
+foo()'i32 { bar() }
+bar()'i32 { foo() }
 ```

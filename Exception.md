@@ -1,3 +1,5 @@
+### Not working yet
+
 Throw takes a single parameter which is the exception. The exception can be any value type: function, int, float, string.
 ```
 throw("hi")

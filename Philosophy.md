@@ -1,4 +1,4 @@
-The SJ language based on the following principles:
+# The SJ language based on the following principles:
 * minimize language constructs
 * minimize heap allocation
 * enforce data thread locality

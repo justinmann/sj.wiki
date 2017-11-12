@@ -31,9 +31,9 @@
    * [Factory Method](https://github.com/justinmann/sj/wiki/Pattern:-Factory-Method)
    * [Singleton](https://github.com/justinmann/sj/wiki/Pattern:-Singleton)
 * Ideas
-   * [Async-Actor](https://github.com/justinmann/sj/wiki/Async-Actor)
-   * [Async-Array](https://github.com/justinmann/sj/wiki/Async-Array)
-   * [Async-Task](https://github.com/justinmann/sj/wiki/Async-Task)
+   * [Async Actor](https://github.com/justinmann/sj/wiki/Async-Actor)
+   * [Async Array](https://github.com/justinmann/sj/wiki/Async-Array)
+   * [Async Task](https://github.com/justinmann/sj/wiki/Async-Task)
    * [Server](https://github.com/justinmann/sj/wiki/Server)
    * [UI](https://github.com/justinmann/sj/wiki/UI)
 

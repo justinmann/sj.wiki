@@ -1,4 +1,4 @@
-* [Home](https://github.com/justinmann/sj/wiki/Home)
+* [Getting Started](https://github.com/justinmann/sj/wiki/Getting-Started)
 * [Philosophy](https://github.com/justinmann/sj/wiki/Philosophy)
 * Basics
    * [Array](https://github.com/justinmann/sj/wiki/Array)

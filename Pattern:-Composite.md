@@ -13,5 +13,5 @@ button #node (
 table #node (
 	click()
 	getChildren()'list!#node
-)
+) { this }
 ```

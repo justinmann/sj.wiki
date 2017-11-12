@@ -28,7 +28,6 @@
    * [Composite](https://github.com/justinmann/sj/wiki/Pattern:-Composite)
    * [Decorator](https://github.com/justinmann/sj/wiki/Pattern:-Decorator)
    * [Factory Method](https://github.com/justinmann/sj/wiki/Pattern:-Factory-Method)
-   * [Prototype](https://github.com/justinmann/sj/wiki/Pattern:-Prototype)
    * [Singleton](https://github.com/justinmann/sj/wiki/Pattern:-Singleton)
 * Ideas
    * [Async-Actor](https://github.com/justinmann/sj/wiki/Async-Actor)

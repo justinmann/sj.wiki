@@ -11,12 +11,12 @@ logger.info("hi")
 This operator is also handy for creating namespace like behavior:
 ```
 com: ^(
-	google: ^(
+	sj: ^(
 		logger: ^(
 			info(s: 'string)
 		) { this }
 	) { this }
 ) { this } 
 
-com.google.logger.info("hi")
+com.sj.logger.info("hi")
 ```

@@ -1,4 +1,3 @@
-# Async Actor
 ```
 stage : (
 	find :# (queueId : required#int) {

@@ -1,11 +1,11 @@
 # Welcome to SJ!
 
-Let's start with the obligatory Hello World app:
+## Hello World
 ```
 "hello world"
 ```
 
-Let's get a little more advanced and jump into the classic game of high/low:
+## High/Low Game
 ```
 include "common/common.sj"
 
@@ -30,9 +30,29 @@ while !isCorrect {
 
 console.write("Correct\n")
 ```
-
 If you come from a Java/C#/C/C++ background you will immediately recognize most of the syntax. You will notice a few interesting variations from the aforementioned languages:
 * last statement in a block is used as the return value -- this is useful with if/else blocks
 * two types of assignments ":" which is one-time or immutable and "=" which can change value -- immutable assignments make code faster
+
+## OOP/Classes
+```
+class(
+  var1 = 0
+  method1() { 1 }
+  method2(a : 'string) { "hi " + a }
+) { 
+  // This is the constructor, you can initialize all of your variables here
+  var1 = var1 + 1
+  this 
+}
+
+a : class()
+result1 : a.method1() // result1 is 1
+result2 : a.method2("bob") // result2 is "hi bob"
+result3 : a.var1 // result3 is 1
+
+b : class(var1 = 12)
+result4 : b.var1 // result4 is 13
+```
 
 

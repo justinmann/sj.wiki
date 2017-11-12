@@ -1,8 +1,8 @@
-# SJ Tenents
-* minimize language constructs
-* minimize heap allocation
-* enforce data thread locality
-* cross platform
+# SJ Tenets
+* Minimize Language Constructs
+* Minimize Heap Allocation
+* Enforce Data Thread Locality
+* Cross Platform
 
 # Minimize Language Constructs
 SJ is very frugal with its syntax. With a single modified version of a function, SJ implements namespaces, classes, functions.

@@ -1,6 +1,6 @@
 Variable types are automatically detected based on the value assigned
 ```
-x = 0 // this will be type int
+x = 0 // this will be type i32
 ```
 
 There are two types of assignment to variables

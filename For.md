@@ -1,4 +1,4 @@
-For loops have very limited functionality which lets run very quickly.
+For loops have very limited functionality which lets them run very quickly.
 
 You can use them to go from a start value to an end value by increment by one:
 ```

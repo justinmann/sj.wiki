@@ -3,6 +3,7 @@ Here are all intrinsic types
 * i64 - 64-bit signed integer
 * u32 - 32-bit unsigned integer
 * u64 - 64-bit unsigned integer
+* ptr - 32-bit or 64-bit depending on computer
 * f32 - 32-bit float
 * f64 - 32-bit float
 * char - 8-bit unsigned integer
@@ -12,6 +13,7 @@ Here are all intrinsic types
 * map![k, v]
 * struct - when a function returns this, it is returning a struct
 
+```
 0 // i32
 0u // u32
 0l // i64
@@ -22,3 +24,4 @@ Here are all intrinsic types
 true // bool
 "hi" // string
 [1, 2, 3] // array!i32
+```

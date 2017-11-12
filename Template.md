@@ -15,7 +15,7 @@ i : c.getChild(0)
 
 Using a list of template types
 ```
-map!key, value(
+map![key, value](
 	get(k : 'key)'value { }
 ) { this }
 

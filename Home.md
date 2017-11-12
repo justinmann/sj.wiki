@@ -33,7 +33,9 @@ console.write("Correct\n")
 ```
 If you come from a Java/C#/C/C++ background you will immediately recognize most of the syntax. You will notice a few interesting variations from the aforementioned languages:
 * last statement in a block is used as the return value -- this is useful with if/else blocks
-* two types of assignments ":" which is one-time or immutable and "=" which can change value -- immutable assignments make code faster
+* two types of assignments:
+   * ":" which is one-time or immutable -- immutable assignments make code faster
+   * "=" which can change value
 
 ## OOP/Classes
 ```

@@ -1,4 +1,4 @@
-Welcome to SJ!
+# Welcome to SJ!
 
 Let's start with the obligatory Hello World app:
 ```

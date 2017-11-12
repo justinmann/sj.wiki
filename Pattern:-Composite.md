@@ -1,20 +1,17 @@
-The composite pattern is used to divide the task into many smaller classes, usually where each of those classes are derived from a common base class. In SJ, there is no support class derivation so we accomplish the same behavior using a base interface:
+The composite pattern is used to divide the task into many smaller classes, usually where each of those classes are derived from a common base class. In SJ, there is no support for derived classes so we accomplish the same behavior using a base interface:
 ```
 #node(
-	draw()
 	click()
-	children :' list!#node
+	getChildren()'list!#node
 )
 
-button # node(
-	draw()
+button #node (
 	click()
-	children : list!#node()
-)
+	getChildren()'list!#node
+) { this }
 
-table # node(
-	draw()
+table #node (
 	click()
-	children : list!#node()
+	getChildren()'list!#node
 )
 ```

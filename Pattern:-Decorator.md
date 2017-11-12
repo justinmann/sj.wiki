@@ -14,7 +14,7 @@ listLayout #layout (
 // If you want the entire interface implemented by another class
 button #layout (
 	// Implement the interface using another class
-	layout: listLayout()
+	l: listLayout()
 	measure() { l.measure() }
 	position() { l.position() }
 )

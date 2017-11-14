@@ -10,6 +10,7 @@
    * [Tuple](https://github.com/justinmann/sj/wiki/Tuple)
    * [Type](https://github.com/justinmann/sj/wiki/Type)
    * [Variable](https://github.com/justinmann/sj/wiki/Variable)
+   * [Option](https://github.com/justinmann/sj/wiki/Option)
 * Control Flow
    * [For](https://github.com/justinmann/sj/wiki/For)
    * [If](https://github.com/justinmann/sj/wiki/If)

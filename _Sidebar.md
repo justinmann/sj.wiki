@@ -15,7 +15,6 @@
    * [For](https://github.com/justinmann/sj/wiki/For)
    * [If](https://github.com/justinmann/sj/wiki/If)
    * [While](https://github.com/justinmann/sj/wiki/While)
-   * [Exception](https://github.com/justinmann/sj/wiki/Exception)
 * Functions
    * [Function](https://github.com/justinmann/sj/wiki/Function)
    * [Class](https://github.com/justinmann/sj/wiki/Class)
@@ -37,4 +36,5 @@
    * [Async Task](https://github.com/justinmann/sj/wiki/Async-Task)
    * [Server](https://github.com/justinmann/sj/wiki/Server)
    * [UI](https://github.com/justinmann/sj/wiki/UI)
+   * [Exception](https://github.com/justinmann/sj/wiki/Exception)
 

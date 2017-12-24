@@ -14,6 +14,7 @@
    * [Option](https://github.com/justinmann/sj/wiki/Option)
    * [Package](https://github.com/justinmann/sj/wiki/Package)
    * [Memory](https://github.com/justinmann/sj/wiki/Memory)
+   * [Callback](https://github.com/justinmann/sj/wiki/Callback)
 * Control Flow
    * [For](https://github.com/justinmann/sj/wiki/For)
    * [If](https://github.com/justinmann/sj/wiki/If)

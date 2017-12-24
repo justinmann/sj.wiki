@@ -11,6 +11,7 @@
    * [Type](https://github.com/justinmann/sj/wiki/Type)
    * [Variable](https://github.com/justinmann/sj/wiki/Variable)
    * [Option](https://github.com/justinmann/sj/wiki/Option)
+   * [Package](https://github.com/justinmann/sj/wiki/Package)
 * Control Flow
    * [For](https://github.com/justinmann/sj/wiki/For)
    * [If](https://github.com/justinmann/sj/wiki/If)

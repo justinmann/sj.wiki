@@ -1,15 +1,15 @@
 Variable types are automatically detected based on the value assigned
 ```
-x = 0 // this will be type i32
+x := 0 // this will be type i32
 ```
 
 There are two types of assignment to variables
-* mutable (can change) `=` 
+* mutable (can change) `:=` 
 * immutable (cannot change) `:`
 
 For example, this is okay
 ```
-x = 0
+x := 0
 x = 1
 ```
 This is not

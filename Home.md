@@ -4,7 +4,7 @@
 ```
 "hello world"
 ```
-This is complete valid SJ program. No need to go through the traditional main function ceremony.
+This is a complete valid SJ program, no need to make it anymore complicated.
 
 ## High/Low Game
 ```

@@ -13,6 +13,7 @@
    * [Enum](https://github.com/justinmann/sj/wiki/Enum)
    * [Option](https://github.com/justinmann/sj/wiki/Option)
    * [Package](https://github.com/justinmann/sj/wiki/Package)
+   * [Memory](https://github.com/justinmann/sj/wiki/Memory)
 * Control Flow
    * [For](https://github.com/justinmann/sj/wiki/For)
    * [If](https://github.com/justinmann/sj/wiki/If)

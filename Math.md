@@ -31,3 +31,11 @@ Comparison:
 1.0 < 2		// compiler error: left and right value must be the same type 
 true < false	// compiler error: comparison is not support on bool
 ```
+
+Boolean Math:
+```
+0x0001  or 0x0010  // 0x0011
+0x0011 and 0x0010  // 0x0010
+0x0101 xor 0x0110  // 0x0011
+not 0x00000010     // 0x11111101
+```

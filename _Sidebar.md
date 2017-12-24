@@ -10,6 +10,7 @@
    * [Tuple](https://github.com/justinmann/sj/wiki/Tuple)
    * [Type](https://github.com/justinmann/sj/wiki/Type)
    * [Variable](https://github.com/justinmann/sj/wiki/Variable)
+   * [Enum](https://github.com/justinmann/sj/wiki/Enum)
    * [Option](https://github.com/justinmann/sj/wiki/Option)
    * [Package](https://github.com/justinmann/sj/wiki/Package)
 * Control Flow

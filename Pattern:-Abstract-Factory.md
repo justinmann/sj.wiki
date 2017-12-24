@@ -21,21 +21,3 @@ linuxButtonFactory#buttonFactory(
 	}
 )
 ```
-
-### Not working yet
-However, if you know which implementation is required at compile time, then you use compiler pre-processing to change the implementation which removes the interfaces and enables faster execution time, because interface methods cannot be inlined.
-```
-% os == "linux" {
-button(
-	click() {
-		// Handle click
-	}
-)
-
-buttonFactory(
-	create() {
-		button()
-	}
-)		
-}%
-```

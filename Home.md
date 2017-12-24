@@ -8,8 +8,6 @@ This is complete valid SJ program. No need to go through the traditional main fu
 
 ## High/Low Game
 ```
-include "lib/common/common.sj"
-
 console.write("Shall we play\n")
 
 num : i32_random() % 10 + 1

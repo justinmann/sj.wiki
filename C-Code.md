@@ -19,17 +19,17 @@ To make it easy to inter-operate with SJ, there are several macros you can use i
 In C you may also need to access an SJ variable:
 ```
 class(
-	y : 0
-	func(x : 0) {
-		result := 0
-		--c--
-		result = x + _parent->y;
-		--c--
-	}
-) { 
-	--c--
-	_this->y = 1234;
-	--c--
-	this 
+    y : 0
+    func(x : 0) {
+        result := 0
+        --c--
+        result = x + _parent->y;
+        --c--
+    }
+) {
+    --c--
+    _this->y = 1234;
+    --c--
+    this 
 }
 ```

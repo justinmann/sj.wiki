@@ -23,7 +23,7 @@ Iterate over an array
 ```
 l : [1, 2, 3]
 total = 0
-l.each(^(i'int) {
+l.each((i : 'i32) {
 	total += i
 })
 ```

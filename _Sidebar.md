@@ -18,6 +18,7 @@
    * [For](https://github.com/justinmann/sj/wiki/For)
    * [If](https://github.com/justinmann/sj/wiki/If)
    * [While](https://github.com/justinmann/sj/wiki/While)
+   * [IfValid](https://github.com/justinmann/sj/wiki/IfValid)
 * Functions
    * [Function](https://github.com/justinmann/sj/wiki/Function)
    * [Class](https://github.com/justinmann/sj/wiki/Class)

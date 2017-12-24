@@ -1,4 +1,4 @@
-In SJ, the abstract factory pattern can be implemented using interfaces, as in the below example. This is best solution if you require the ability to switch between implementations at run-time.
+In SJ, the abstract factory pattern can be implemented using interfaces, as in the below example:
 ```
 #button(
 	click()'void

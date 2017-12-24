@@ -25,7 +25,7 @@ for x : 1 toReverse 10 {
 If start is greater than end then the for loop will not run:
 ```
 for x : 10 to 1 {
-	// This will never run
+    // This will never run
 }
 ```
 

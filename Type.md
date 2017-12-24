@@ -10,7 +10,7 @@ Here are all intrinsic types
 * bool - 1-bit integer
 * string - null terminated string
 * array!t - an array of fixed size where every element is the same type
-* map![k, v]
+* hash![k, v]
 * struct - when a function returns this, it is returning a struct
 
 ```
@@ -24,4 +24,5 @@ Here are all intrinsic types
 true // bool
 "hi" // string
 [1, 2, 3] // array!i32
+{ "a" : "apple", "b" : "boy" } // hash![string, string]
 ```

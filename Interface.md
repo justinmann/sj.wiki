@@ -20,6 +20,8 @@ b : button()
 ib : b as #button
 ib.click()
 
-ic : ib as #control? // when casting from between interfaces you will receive an option because the underlying class may not implement this interface
+ic : ib as #control? 
+// when casting from between interfaces you will receive
+// an option because the underlying class may not implement this interface
 ic?.layout(0, 0)
 ```

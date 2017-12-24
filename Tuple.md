@@ -7,10 +7,11 @@ a.item2 // gets second value in tuple -- "hello"
 
 // One way to use tuples to make it easy to return errors and results from the same function
 func() {
-	if somethingBad
-		(0, error("failure"))
-	else
-		(1, error.success())
+    if somethingBad {
+        (0, error("failure"))
+    } else {
+        (1, error.success())
+    }
 }
 
 (result:, error:) func()

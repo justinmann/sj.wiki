@@ -5,15 +5,13 @@
 * Cross Platform
 
 # Minimize Language Constructs
-SJ is very frugal with its syntax. With a single modified version of a function, SJ implements namespaces, classes, functions.
+SJ is very frugal with its syntax. With a single modified version of a function, SJ implements classes & functions.
 ```
-frugal : ^(
-  syntax(
-    isFun() { true }
-  ) { this }
+syntax(
+  isFun() { true }
 ) { this }
 
-question : frugal.syntax()
+question : syntax()
 question.isFun()
 ```
 

@@ -22,6 +22,7 @@
    * [Lambda](https://github.com/justinmann/sj/wiki/Lambda)
    * [Template](https://github.com/justinmann/sj/wiki/Template)
    * [Operator Overloading](https://github.com/justinmann/sj/wiki/Operator-Overloading)
+   * [Helper Functions](https://github.com/justinmann/sj/wiki/Helper-Functions)
 * Design Patterns
    * [Abstract Factory](https://github.com/justinmann/sj/wiki/Pattern:-Abstract-Factory)
    * [Adapter](https://github.com/justinmann/sj/wiki/Pattern:-Adapter)

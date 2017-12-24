@@ -12,6 +12,9 @@ complex(
   multiply(num : 'complex) { 
     complex(real : real * num.real + imag * num.image, imag : imag * num.real + real * num.imag) 
   }
+  multiplyF64(x : 'f64) {
+    complex(real : real * x, imag : imag * x)
+  }
   divide(num : 'complex) {
     /* However you divide complex numbers */ 
   }
@@ -45,4 +48,9 @@ a++
 a--
 a.distance
 a.distance = 1.0
+a * 3.0    
+// This will find a method by taking 'multiply' concatenated with the type or 'multiplyf32'
+// This also works for interfaces & templates but it creates non-standard function names
+// which required escaping like this `multiply#foo`() or `multiplyArray!i32`()
+// This is compatible with helper functions
 ```

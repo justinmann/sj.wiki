@@ -5,7 +5,8 @@ a.item1 // gets first value in tuple -- 1
 a.item2 // gets second value in tuple -- "hello"
 (val:, name:) a // copies first value to val and second value to name
 
-// One way to use tuples to make it easy to return errors and results from the same function
+// One way to use tuples to make it easy to 
+// return errors and results from the same function
 func() {
     if somethingBad {
         (0, error("failure"))

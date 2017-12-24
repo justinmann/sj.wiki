@@ -10,7 +10,8 @@ Here are all intrinsic types
 * bool - 1-bit integer
 * string - null terminated string
 * array!t - an array of fixed size where every element is the same type
-* hash![k, v]
+* list!t - same as array, but can grow
+* hash![k, v] - a hash map where every key & value is the same type
 * struct - when a function returns this, it is returning a struct
 
 ```
@@ -25,4 +26,5 @@ true // bool
 "hi" // string
 [1, 2, 3] // array!i32
 { "a" : "apple", "b" : "boy" } // hash![string, string]
+list!i32([1, 2, 3]).add(5) // list!i32
 ```

@@ -20,6 +20,7 @@
    * [If](https://github.com/justinmann/sj/wiki/If)
    * [While](https://github.com/justinmann/sj/wiki/While)
    * [IfValid](https://github.com/justinmann/sj/wiki/IfValid)
+   * [Switch](https://github.com/justinmann/sj/wiki/Switch)
 * Functions
    * [Function](https://github.com/justinmann/sj/wiki/Function)
    * [Class](https://github.com/justinmann/sj/wiki/Class)
